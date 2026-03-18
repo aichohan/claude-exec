@@ -1,0 +1,40 @@
+{
+  "name": "claude-exec",
+  "version": "0.1.0",
+  "description": "Turn natural language into real system commands. A lightweight CLI wrapper around Claude Code.",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-exec": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "cli",
+    "ai",
+    "terminal",
+    "natural-language",
+    "claude-code",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0"
+  }
+}
